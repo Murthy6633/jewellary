@@ -1,0 +1,2 @@
+# jewellary
+static website
